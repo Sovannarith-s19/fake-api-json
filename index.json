@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Manchester United Home Jersey",
+    "team": "Manchester United",
+    "price": 59.99,
+    "size": ["S", "M", "L", "XL"],
+    "image": "https://i.imgur.com/1.jpg",
+    "description": "Official home jersey 2025 season",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Real Madrid Away Jersey",
+    "team": "Real Madrid",
+    "price": 64.99,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/2.jpg",
+    "description": "Away kit with modern design",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Barcelona Home Jersey",
+    "team": "Barcelona",
+    "price": 62.50,
+    "size": ["S", "M", "L"],
+    "image": "https://i.imgur.com/3.jpg",
+    "description": "Classic red and blue stripes",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Liverpool Home Jersey",
+    "team": "Liverpool",
+    "price": 58.00,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/4.jpg",
+    "description": "Premium quality home kit",
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Chelsea Third Jersey",
+    "team": "Chelsea",
+    "price": 55.99,
+    "size": ["S", "M"],
+    "image": "https://i.imgur.com/5.jpg",
+    "description": "Stylish third kit",
+    "inStock": false
+  },
+  {
+    "id": 6,
+    "name": "Arsenal Home Jersey",
+    "team": "Arsenal",
+    "price": 60.00,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/6.jpg",
+    "description": "Red and white classic jersey",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "PSG Home Jersey",
+    "team": "Paris Saint-Germain",
+    "price": 67.00,
+    "size": ["S", "M", "L"],
+    "image": "https://i.imgur.com/7.jpg",
+    "description": "Luxury design jersey",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Bayern Munich Home Jersey",
+    "team": "Bayern Munich",
+    "price": 63.00,
+    "size": ["M", "L"],
+    "image": "https://i.imgur.com/8.jpg",
+    "description": "German champions jersey",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Juventus Home Jersey",
+    "team": "Juventus",
+    "price": 61.50,
+    "size": ["S", "M", "L"],
+    "image": "https://i.imgur.com/9.jpg",
+    "description": "Black and white stripes",
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "AC Milan Home Jersey",
+    "team": "AC Milan",
+    "price": 59.00,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/10.jpg",
+    "description": "Iconic red and black design",
+    "inStock": false
+  },
+  {
+    "id": 11,
+    "name": "Inter Milan Away Jersey",
+    "team": "Inter Milan",
+    "price": 60.00,
+    "size": ["S", "M"],
+    "image": "https://i.imgur.com/11.jpg",
+    "description": "Clean away kit",
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "name": "Tottenham Home Jersey",
+    "team": "Tottenham",
+    "price": 57.99,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/12.jpg",
+    "description": "White home jersey",
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "name": "Dortmund Home Jersey",
+    "team": "Borussia Dortmund",
+    "price": 58.50,
+    "size": ["S", "M", "L"],
+    "image": "https://i.imgur.com/13.jpg",
+    "description": "Yellow and black design",
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "name": "Atletico Madrid Home Jersey",
+    "team": "Atletico Madrid",
+    "price": 59.99,
+    "size": ["M", "L"],
+    "image": "https://i.imgur.com/14.jpg",
+    "description": "Red and white stripes",
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "name": "Napoli Home Jersey",
+    "team": "Napoli",
+    "price": 56.00,
+    "size": ["S", "M"],
+    "image": "https://i.imgur.com/15.jpg",
+    "description": "Blue stylish jersey",
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "name": "Leicester City Jersey",
+    "team": "Leicester City",
+    "price": 54.99,
+    "size": ["M", "L"],
+    "image": "https://i.imgur.com/16.jpg",
+    "description": "Simple blue kit",
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "name": "Ajax Home Jersey",
+    "team": "Ajax",
+    "price": 57.00,
+    "size": ["S", "M", "L"],
+    "image": "https://i.imgur.com/17.jpg",
+    "description": "Classic Ajax design",
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "name": "Roma Home Jersey",
+    "team": "AS Roma",
+    "price": 55.50,
+    "size": ["M", "L"],
+    "image": "https://i.imgur.com/18.jpg",
+    "description": "Deep red jersey",
+    "inStock": false
+  },
+  {
+    "id": 19,
+    "name": "Sevilla Home Jersey",
+    "team": "Sevilla",
+    "price": 53.99,
+    "size": ["S", "M"],
+    "image": "https://i.imgur.com/19.jpg",
+    "description": "Minimal white design",
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "name": "Newcastle United Jersey",
+    "team": "Newcastle United",
+    "price": 58.99,
+    "size": ["M", "L", "XL"],
+    "image": "https://i.imgur.com/20.jpg",
+    "description": "Black and white kit",
+    "inStock": true
+  }
+]
